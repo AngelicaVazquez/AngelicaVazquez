@@ -10,6 +10,7 @@ De acuerdo con mi formación y experiencia profesional, domino y trabajo activam
 
 ### Lenguajes y frameworks (Backend & Frontend)
 - `Java` (con framework `Spring` para APIs REST)
+- `Python`
 - `JavaScript`
 - `Vue.js`
 - `Node.js`
